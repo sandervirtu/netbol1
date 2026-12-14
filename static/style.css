@@ -1,0 +1,31 @@
+:root{color-scheme:dark;--bg:#101417;--surface:#171e23;--line:#334048;--ink:#eff8f6;--muted:#acbebf;--accent:#86f3c5;--dark:#10241c}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top right,#213530,var(--bg) 48%);min-height:100vh;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header{display:flex;align-items:center;justify-content:space-between;padding:1rem max(1rem,calc((100% - 68rem)/2));border-bottom:1px solid var(--line);background:#101417}
+main{max-width:70rem;margin:auto;padding:2rem 1rem 5rem}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;letter-spacing:-.05em;margin:0 0 1rem}
+h2{font-size:1.1rem;margin:0 0 .75rem}
+p{margin:.5rem 0 1rem}
+a{color:var(--accent);overflow-wrap:anywhere}
+.brand{font-weight:750;color:var(--ink);text-decoration:none}
+.brand span{color:var(--accent);font-size:1.35rem}
+section{border:1px solid var(--line);background:var(--surface);border-radius:1rem;padding:1.25rem;margin-bottom:1rem;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+form{display:grid;gap:.65rem}
+form + form{margin-top:1rem}
+label{display:grid;gap:.25rem;color:var(--muted)}
+input,select,button,.button{font:inherit;border-radius:.55rem;padding:.55rem .8rem}
+input,select{border:1px solid var(--line);background:#101417;color:var(--ink);width:100%}
+button,.button{background:var(--accent);color:var(--dark);border:0;font-weight:750;cursor:pointer;width:fit-content;text-decoration:none;display:inline-block}
+button:hover,.button:hover{background:#b4ffde}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.status,.notice{border-left:3px solid var(--accent);padding:.45rem .75rem;background:#243931;width:fit-content}
+.muted,small{color:var(--muted)}
+.balance{font-size:2.5rem;font-weight:750}
+.table{overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}
+th,td{padding:.55rem;border-bottom:1px solid var(--line)}
+th{color:var(--muted)}
+td form{display:inline}
+code{color:var(--accent);user-select:all}
+.redeem{max-width:34rem}
